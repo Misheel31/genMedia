@@ -520,7 +520,13 @@ const subcategories = {
     "Social Media Design",
     "Advertising Design",
   ],
-  video: ["All", "Long Form Video", "Short Form Video", "Commercials"],
+  video: [
+    "All",
+    "Long Form Video",
+    "Short Form Video",
+    "Talking Head Videos",
+    "Commercials",
+  ],
   photography: [
     "All",
     "Product Photography",
