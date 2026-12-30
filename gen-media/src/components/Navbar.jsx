@@ -195,7 +195,7 @@ function Navbar() {
               Portfolio
             </a>
 
-            <a href="/blogs" className={navClass("/blogs")}>
+            <a href="/blog" className={navClass("/blog")}>
               Blog
             </a>
 
