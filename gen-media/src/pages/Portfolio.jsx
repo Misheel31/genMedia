@@ -522,9 +522,9 @@ const subcategories = {
   ],
   video: [
     "All",
-    "Long Form Video",
     "Short Form Video",
     "Talking Head Videos",
+    "Long Form Video",
     "Commercials",
   ],
   photography: [

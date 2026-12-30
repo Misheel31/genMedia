@@ -59,6 +59,21 @@ function AdminDashboard() {
             </button>
           </div>
 
+          {/* Blog */}
+          <div className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
+            <h3 className="font-semibold text-[#2C2C2C]">Blog</h3>
+            <p className="text-sm text-gray-500 mt-2">
+              Upload photos, share updates, and manage blog posts
+            </p>
+
+            <button
+              onClick={() => navigate("/admin/blog")}
+              className="mt-5 text-sm font-semibold text-[#FF9800] cursor-pointer"
+            >
+              Manage →
+            </button>
+          </div>
+
           <div className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
             <h3 className="font-semibold text-[#2C2C2C]">Courses</h3>
 
@@ -100,4 +115,3 @@ function AdminDashboard() {
 }
 
 export default AdminDashboard;
-

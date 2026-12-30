@@ -9,11 +9,13 @@ import Hero from "./components/Hero";
 import Navbar from "./components/Navbar";
 import Academy from "./pages/Academy";
 import AcademyDetail from "./pages/AcademyDetail";
+import AdminBlog from "./pages/Admin/AdminBlog";
 import AdminCourses from "./pages/Admin/AdminCourses";
 import AdminDashboard from "./pages/Admin/AdminDashboard";
 import AdminLogin from "./pages/Admin/AdminLogin";
 import AdminPortfolio from "./pages/Admin/AdminPortfolio";
 import AdminRoute from "./pages/Admin/AdminRoute";
+import Blog from "./pages/Blog";
 import Contact from "./pages/Contact";
 import FeaturedPortfolio from "./pages/FeaturedPortfolio";
 import Portfolio from "./pages/Portfolio";
@@ -45,6 +47,7 @@ function PublicLayout() {
         <Route path="/services" element={<Services />} />
         <Route path="/portfolio" element={<Portfolio />} />
         <Route path="/portfolio/:id" element={<PortfolioDetail />} />
+        <Route path="/blogs" element={<Blog />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/teams" element={<Team />} />
         <Route path="/academy" element={<Academy />} />
@@ -84,6 +87,14 @@ function AdminLayout() {
         element={
           <AdminRoute>
             <AdminPortfolio />
+          </AdminRoute>
+        }
+      />
+      <Route
+        path="/admin/blog"
+        element={
+          <AdminRoute>
+            <AdminBlog />
           </AdminRoute>
         }
       />

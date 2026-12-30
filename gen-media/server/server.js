@@ -5,12 +5,13 @@ import mongoose from "mongoose";
 
 import errorMiddleware from "./middleware/errormiddleware.js";
 import adminRoutes from "./routes/adminRoutes.js";
+import blogRoutes from "./routes/blogRoutes.js";
 import contactRoutes from "./routes/contactRoutes.js";
 import coursesRoutes from "./routes/coursesRoutes.js";
 import enrollmentRoutes from "./routes/enrollmentRoutes.js";
 import portfolioRoutes from "./routes/portfolioRoutes.js";
 dotenv.config();
- 
+
 const app = express();
 
 app.use(
@@ -39,6 +40,7 @@ app.use("/api/courses", coursesRoutes);
 app.use("/api/portfolios", portfolioRoutes);
 app.use("/api/enrollments", enrollmentRoutes);
 app.use("/api/admin", adminRoutes);
+app.use("/api/blogs", blogRoutes);
 
 // Error middleware
 app.use(errorMiddleware);

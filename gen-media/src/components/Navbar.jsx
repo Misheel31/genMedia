@@ -195,6 +195,10 @@ function Navbar() {
               Portfolio
             </a>
 
+            <a href="/blogs" className={navClass("/blogs")}>
+              Blog
+            </a>
+
             <a href="/academy/courses" className={navClass("/academy/courses")}>
               Academy
             </a>
@@ -326,6 +330,10 @@ function Navbar() {
             className={navClass("/portfolio")}
           >
             Portfolio
+          </a>
+
+          <a href="/blog" onClick={closeMenu} className={navClass("/blog")}>
+            Blog
           </a>
 
           <a
