@@ -47,7 +47,7 @@ function PublicLayout() {
         <Route path="/services" element={<Services />} />
         <Route path="/portfolio" element={<Portfolio />} />
         <Route path="/portfolio/:id" element={<PortfolioDetail />} />
-        <Route path="/blogs" element={<Blog />} />
+        <Route path="/blog" element={<Blog />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/teams" element={<Team />} />
         <Route path="/academy" element={<Academy />} />
